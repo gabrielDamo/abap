@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabriel ABAP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" data-route="home" aria-label="Ir para Home">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">Gabriel ABAP</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação">
+        <a class="nav__link is-active" href="#home" data-route="home">Home</a>
+        <a class="nav__link" href="#pastas" data-route="pastas">Pastas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container site-main">
+    <!-- HOME -->
+    <section id="view-home" class="view is-active" aria-label="Home">
+      <section class="hero">
+        <div class="hero__left">
+          <span class="badge">Portfólio • SAP ABAP</span>
+          <h1>Gabriel <span class="grad">SAP ABAP</span></h1>
+
+          <p class="muted hero__bio">
+            Desenvolvedor focado em SAP ABAP. Aqui eu mostro meus projetos, estudos e evolução
+            de forma organizada.
+          </p>
+<div class="hero__actions">
+  <a class="btn btn--primary" href="#pastas" data-route="pastas">Ver projetos</a>
+  <button class="btn" id="btnOpenCareer" type="button">Carreira</button>
+  <a class="btn" href="assets/cv-gabriel.pdf" download>Baixar currículo</a>
+</div>
+          <div class="socials" aria-label="Redes sociais">
+            <a class="social" href="https://instagram.com/" target="_blank" rel="noopener">📷 Instagram</a>
+            <a class="social" href="https://tiktok.com/" target="_blank" rel="noopener">🎵 TikTok</a>
+            <a class="social" href="https://linkedin.com/" target="_blank" rel="noopener">💼 LinkedIn</a>
+            <a class="social" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">💬 WhatsApp</a>
+          </div>
+<!-- Painel grande: Carreira (abre/fecha) -->
+<section class="careerPanel" id="careerPanelBig" hidden>
+  <div class="panelcard">
+    <div class="panelcard__head">
+      <div>
+        <h2>Carreira profissional</h2>
+        <p class="muted">Resumo completo da minha experiência e evolução.</p>
+      </div>
+
+      <button class="btn" id="btnCloseCareer" type="button">Fechar</button>
+    </div>
+
+    <div class="panelcard__body">
+      <div class="careerBig">
+        <div class="careerBig__item">
+          <div class="careerBig__when">2025 — Atual</div>
+          <div class="careerBig__content">
+            <h3>Analista de Sistemas</h3>
+            <p class="muted">
+              Escreva aqui com mais detalhe: projetos que você participou, tecnologias, resultados,
+              responsabilidades, etc.
+            </p>
+            <ul class="bullet">
+              <li>Suporte e sustentação de sistemas</li>
+              <li>Infraestrutura / redes</li>
+              <li>Automação / melhorias</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="careerBig__item">
+          <div class="careerBig__when">2024 — 2025</div>
+          <div class="careerBig__content">
+            <h3>Auxiliar de TI</h3>
+            <p class="muted">
+              Atendimento ao usuário, manutenção, apoio técnico e rotinas internas.
+            </p>
+            <ul class="bullet">
+              <li>Helpdesk e manutenção</li>
+              <li>Instalação e configuração</li>
+              <li>Organização de demandas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="careerBig__item">
+          <div class="careerBig__when">Cursos</div>
+          <div class="careerBig__content">
+            <h3>ABAP / Full Stack / Azure AI-900</h3>
+            <p class="muted">
+              Aqui você descreve seus cursos e o que aprendeu. Pode colocar links na aba Pastas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+          <div class="chips">
+            <span class="chip">ABAP</span>
+            <span class="chip">Open SQL</span>
+            <span class="chip">ALV</span>
+            <span class="chip">CDS</span>
+            <span class="chip">OData</span>
+            <span class="chip">Debug</span>
+          </div>
+        </div>
+
+        <aside class="hero__right">
+          <div class="profilecard">
+            <div class="profilecard__photo">
+              <img src="assets/minha-foto.jpg" alt="Foto de Gabriel" />
+            </div>
+
+            <div class="profilecard__info">
+              <div class="profilecard__name">Gabriel</div>
+              <div class="profilecard__role muted">SAP ABAP • Portfólio</div>
+
+              <div class="profilecard__mini">
+                <div class="mini">
+                  <div class="mini__label">Foco</div>
+                  <div class="mini__value">ABAP + Projetos</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__label">Conteúdo</div>
+                  <div class="mini__value">Estudos + Evidências</div>
+                </div>
+              </div>
+                <!-- Aba/Seção que abre ao clicar: Carreira -->
+<div class="accordion" style="margin-top: 10px;">
+  <button class="accordion__btn" id="btnCareer" type="button" aria-expanded="false" aria-controls="careerPanel">
+    <span>📌 Carreira profissional</span>
+    <span class="accordion__icon" aria-hidden="true">▾</span>
+  </button>
+
+  <div class="accordion__panel" id="careerPanel" hidden>
+    <div class="career">
+      <div class="career__item">
+        <div class="career__when">2025 — Atual</div>
+        <div class="career__what">
+          <strong>Analista de Sistemas</strong>
+          <div class="muted small">Suporte, redes, infraestrutura, sistemas e projetos.</div>
+        </div>
+      </div>
+
+      <div class="career__item">
+        <div class="career__when">2024 — 2025</div>
+        <div class="career__what">
+          <strong>Auxiliar de TI</strong>
+          <div class="muted small">Atendimento, manutenção e apoio técnico.</div>
+        </div>
+      </div>
+
+      <div class="career__item">
+        <div class="career__when">Cursos</div>
+        <div class="career__what">
+          <strong>ABAP / Full Stack / Azure AI-900</strong>
+          <div class="muted small">Conteúdos e certificados no portfólio.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+              <a class="btn btn--primary btn--full" href="#pastas" data-route="pastas">Ver meus projetos</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </section>
+
+    <!-- PASTAS -->
+    <section id="view-pastas" class="view" aria-label="Pastas">
+      <div class="viewhead">
+        <div>
+          <h1>Pastas</h1>
+          <p class="muted">Escolha uma pasta: Projetos, Sintaxe ou outra categoria.</p>
+        </div>
+      </div>
+
+      <!-- "Pastas internas" -->
+      <div class="foldersbar" role="tablist" aria-label="Pastas internas">
+        <button class="foldertab is-active" role="tab" aria-selected="true" data-folder="projetos">📁 Projetos</button>
+        <button class="foldertab" role="tab" aria-selected="false" data-folder="sintaxe">📘 Sintaxe SAP ABAP</button>
+        <button class="foldertab" role="tab" aria-selected="false" data-folder="conceitos">📙 Conceitos (você pode renomear)</button>
+      </div>
+
+      <!-- Conteúdos -->
+      <div class="folderview is-active" id="folder-projetos" data-folder-view="projetos" role="tabpanel">
+        <div class="pastas-grid" id="pastasGrid" aria-label="Grade de projetos"></div>
+      </div>
+
+      <div class="folderview" id="folder-sintaxe" data-folder-view="sintaxe" role="tabpanel">
+        <div class="listbox">
+          <div class="listbox__head">
+            <h2>Sintaxe SAP ABAP</h2>
+            <p class="muted">Explicações rápidas e práticas (clique para abrir).</p>
+          </div>
+
+          <div class="itemlist" id="syntaxList"></div>
+        </div>
+      </div>
+
+      <div class="folderview" id="folder-conceitos" data-folder-view="conceitos" role="tabpanel">
+        <div class="listbox">
+          <div class="listbox__head">
+            <h2>Conceitos</h2>
+            <p class="muted">Aqui você coloca conceitos/teoria/boas práticas (você decide o nome).</p>
+          </div>
+
+          <div class="itemlist" id="conceptsList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de arquivos do projeto -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="true"></div>
+
+    <div class="modal__card" role="dialog" aria-modal="true" aria-label="Arquivos do projeto">
+      <div class="modal__head">
+        <div class="modal__titlewrap">
+          <strong id="modalTitle">Projeto</strong>
+          <span class="muted small" id="modalPath">—</span>
+        </div>
+        <button class="iconbtn" data-close="true" aria-label="Fechar">✕</button>
+      </div>
+
+      <div class="modal__body">
+        <div class="filelist" id="modalFiles" aria-label="Lista de arquivos"></div>
+      </div>
+
+      <div class="modal__foot">
+        <a class="btn btn--primary" id="modalOpenProject" href="#" target="_blank" rel="noopener">Abrir projeto</a>
+        <button class="btn" data-close="true" type="button">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="muted small">© <span id="year"></span> Gabriel ABAP — Portfólio</span>
+      <span class="muted small">HTML/CSS/JS</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
